@@ -11,7 +11,7 @@ pipeline {
     stages {
         stage('Clone Repo'){
             steps{
-                git branch: 'main', url: 'https://github.com/r36375762-svg/NoteJs-app'
+                git branch: 'main', url: 'https://github.com/r36375762-svg/Note-js'
             }
         }
 
