@@ -6,7 +6,7 @@ async function bootstrap() {
   const port = process.env.PORT || 3000;
 
   await app.listen(port);
-  console.log(`Sawan Sr. Sec. School Haryal website is running at http://localhost:${port}`);
+  console.log(`Sawan Sr. Sec. School Haryal, Pathankot website is running at http://localhost:${port}`);
 }
 
 bootstrap();
